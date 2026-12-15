@@ -12,6 +12,8 @@ stored in a database and shown in a leaderboard.
 * **Protocol**: line-based text protocol, documented in [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
 * **Tests**: 37 automated JUnit tests (unit, stub-based, multithreaded, failure detection, load).
 
+Source code: https://github.com/rbindech/QuizArena
+
 ## 1. Requirements
 
 * JDK **17 or newer** (tested with OpenJDK 21). Check with `java -version`.
