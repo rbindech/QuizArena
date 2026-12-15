@@ -1,0 +1,43 @@
+# QuizArena question bank
+# Format: category|question|option A|option B|option C|option D|correct letter
+# Loaded into the database the first time the server starts (only if the table is empty).
+OOP|Which OOP principle hides the internal state of an object behind methods?|Inheritance|Encapsulation|Polymorphism|Recursion|B
+OOP|In Java, which keyword is used to inherit from a class?|implements|inherits|extends|super|C
+OOP|A Java interface method without a body is implicitly...|private|static|final|abstract|D
+OOP|What does method overriding provide?|Run-time polymorphism|Compile-time polymorphism|Multiple inheritance of state|Garbage collection|A
+OOP|Which of these cannot be instantiated directly?|A final class|An abstract class|A concrete class|An enum constant|B
+OOP|Which access modifier makes a member visible only inside its own class?|public|protected|private|default (package)|C
+OOP|What is the parent of every class in Java?|Object|Class|Base|Main|A
+OOP|Which design pattern guarantees a class has only one instance?|Observer|Factory|Singleton|Adapter|C
+OOP|The Swing ActionListener mechanism is an example of which pattern?|Observer|Decorator|Builder|Proxy|A
+OOP|Which keyword refers to the current object in Java?|self|this|me|current|B
+Java|Which collection does NOT allow duplicate elements?|ArrayList|LinkedList|HashSet|Vector|C
+Java|Which class is used to read text from a socket line by line?|FileReader|BufferedReader|Scanner only|DataOutputStream|B
+Java|Which method starts a new thread of execution?|run()|execute()|start()|begin()|C
+Java|Which keyword makes a method usable by only one thread at a time per object?|volatile|transient|synchronized|atomic|C
+Java|What does JDBC stand for?|Java Database Connectivity|Java Data Base Compiler|Joint Database Control|Java Driver Bean Class|A
+Java|Which exception is thrown when connecting to a port where no server listens?|FileNotFoundException|ConnectException|NullPointerException|ArithmeticException|B
+Java|What is the size of an int in Java?|16 bits|32 bits|64 bits|Depends on the OS|B
+Java|Which Swing method must be used to update the GUI from another thread?|SwingUtilities.invokeLater|Thread.sleep|System.gc|Runtime.exec|A
+Networking|Which transport protocol does a Java Socket use by default?|UDP|TCP|ICMP|HTTP|B
+Networking|What is the default port of HTTP?|21|25|80|443|C
+Networking|127.0.0.1 refers to...|The router|The local machine|A DNS server|The broadcast address|B
+Networking|Which class waits for incoming TCP connections in Java?|Socket|DatagramSocket|ServerSocket|URLConnection|C
+Networking|How many bits are in an IPv4 address?|16|32|64|128|B
+Networking|Which protocol translates domain names into IP addresses?|DHCP|FTP|DNS|SMTP|C
+Database|Which SQL clause filters rows after grouping?|WHERE|HAVING|ORDER BY|LIMIT|B
+Database|Which SQL command removes a table completely?|DELETE|REMOVE|DROP TABLE|TRUNCATE ROW|C
+Database|A PRIMARY KEY must be...|Nullable|Unique and not null|A string|Auto-incremented|B
+Database|Which JDBC object is safest against SQL injection?|Statement|PreparedStatement|ResultSet|DriverManager|B
+General|Which city is nicknamed the City of Heroes (Kota Pahlawan)?|Surabaya|Bandung|Yogyakarta|Medan|A
+General|Surabaya is located on which island?|Sumatra|Java|Bali|Borneo|B
+General|ITS in Surabaya stands for Institut Teknologi...|Sepuluh Nopember|Surabaya Nasional|Sains Indonesia|Sumber Nusantara|A
+General|What is the largest planet in the Solar System?|Saturn|Earth|Jupiter|Neptune|C
+General|How many continents are commonly counted?|5|6|7|8|C
+General|Which gas do plants absorb for photosynthesis?|Oxygen|Nitrogen|Carbon dioxide|Helium|C
+General|What is 2 to the power of 10?|512|1000|1024|2048|C
+General|Who is known as the father of computer science?|Alan Turing|Thomas Edison|Isaac Newton|Nikola Tesla|A
+General|What does CPU stand for?|Central Processing Unit|Computer Power Unit|Core Program Utility|Central Peripheral Unit|A
+General|Which number system uses only 0 and 1?|Decimal|Hexadecimal|Octal|Binary|D
+General|What is the boiling point of water at sea level in Celsius?|90|100|110|120|B
+General|Which ocean lies to the south of Java?|Atlantic Ocean|Arctic Ocean|Indian Ocean|Pacific Ocean|C

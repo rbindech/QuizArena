@@ -1,0 +1,8 @@
+build/
+target/
+quizarena-db/
+derby.log
+*.class
+.idea/
+*.iml
+.vscode/
